@@ -9,8 +9,12 @@ where {url_encoded_latex_math} is the (html or markdown-rendered) version of the
 
 `https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1` to give <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
-The equation I wanted to render the equation $\int_a^b cos(\theta + \pi)$, is a little more complicated since it has some special characters, e.g. `+` is an escape key and instead needs to be encoded as `%2B`. Here all spaces are encoded, too, as `$20`.
+The equation I wanted to render the equation $\int_a^b cos(\theta + \pi)$, is a little more complicated since it has some special characters, e.g. `+` is an escape key and instead needs to be encoded as `%2B`. Here all spaces are encoded, too, as `%20`. HTML embedding doesn't always need these special encodings, but markdown does.
 
-`<img src="https://render.githubusercontent.com/render/math?math=%24%5Cint_a%5Eb%20cos(%5Ctheta%20%2B%20%5Cpi)%24">` to give <img src="<img src="https://render.githubusercontent.com/render/math?math=%24%5Cint_a%5Eb%20cos(%5Ctheta%20%2B%20%5Cpi)%24">">
+`<img src="https://render.githubusercontent.com/render/math?math=%24%5Cint_a%5Eb%20cos(%5Ctheta%20%2B%20%5Cpi)%20%5Cpartial%20%5Ctheta">` to give <img src="https://render.githubusercontent.com/render/math?math=%24%5Cint_a%5Eb%20cos(%5Ctheta%20%2B%20%5Cpi)%20%5Cpartial%20%5Ctheta">
+
+The sizing and alignment can get a little funky with inline equations, but you can change the size by appending a \tiny... \huge to the front of the url like 
+
+`<img src="https://render.githubusercontent.com/render/math?math=\tiny%0A%5Cint_a%5Eb%20cos(%5Ctheta%20%2B%20%5Cpi)%20%5Cpartial%20%5Ctheta">` which renders as <img src="https://render.githubusercontent.com/render/math?math=\tiny%0A%5Cint_a%5Eb%20cos(%5Ctheta%20%2B%20%5Cpi)%20%5Cpartial%20%5Ctheta">
 
 Fortunately, you don't need to remember all the special character encodings. [This app converts](https://jsfiddle.net/8ndx694g/) an equation from latex into a github-embeddable url.
