@@ -19,4 +19,4 @@ The sizing and alignment can get a little funky with inline equations, but you c
 
 Fortunately, you don't need to remember all the special character encodings. 
 
->>>>>>[This app converts](https://jsfiddle.net/8ndx694g/) an equation from latex into a github-embeddable url.<<<<<<
+>[This app converts](https://jsfiddle.net/8ndx694g/) an equation from latex into a github-embeddable url.
