@@ -9,4 +9,4 @@ To do: explain the relationship between phase and frequency and introduce the co
 $$ \nabla L_D(\vec{w}) = \left[ \frac{\partial L_D}{\partial w_0},\dots, \frac{\partial L_D}{\partial w_n}  \right] $$
 
 
--JK
+<img src="https://render.githubusercontent.com/render/math?math= \nabla L_D(\vec{w}) = \left[ \frac{\partial L_D}{\partial w_0},\dots, \frac{\partial L_D}{\partial w_n}  \right] ">
