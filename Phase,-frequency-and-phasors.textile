@@ -1,3 +1,11 @@
 To do: explain the relationship between phase and frequency and introduce the concept of a phasor.
+
 (as a first try at a page)
+
+
+<img src="https://render.githubusercontent.com/render/math?math=\phi_t = \omega_c t">
+
+
+
+
 -JK
